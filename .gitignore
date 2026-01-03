@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+.venv/
+venv/
+airflow_venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Airflow
+airflow.db
+logs/
+
+# Big data (recommended)
+data/beijing/
+data/delhi/
+data/*.csv
+
+# Optional: generated outputs (choose)
+# Figures/
+# Tables/
