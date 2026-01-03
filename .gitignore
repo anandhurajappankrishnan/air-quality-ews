@@ -8,22 +8,19 @@ __pycache__/
 venv/
 airflow_venv/
 
-# Jupyter
-.ipynb_checkpoints/
-
-# OS
-.DS_Store
-Thumbs.db
-
-# Airflow
+# Airflow metadata/logs
 airflow.db
 logs/
 
-# Big data (recommended)
+# OS junk
+.DS_Store
+Thumbs.db
+
+# Big datasets (recommended not to push)
 data/beijing/
 data/delhi/
 data/*.csv
 
-# Optional: generated outputs (choose)
+# Optional: generated outputs (uncomment if you don't want them in GitHub)
 # Figures/
 # Tables/
